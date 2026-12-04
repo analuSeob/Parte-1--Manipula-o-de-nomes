@@ -1,0 +1,25 @@
+<?php
+
+$num_tentativas = 0;
+$min = (int) readline("informe o valor minimo do intervalo: ");
+$max = (int) readline("agora o valor maximo: ");
+$num_aleatorio = mt_rand($min, 50);
+$num_aleatorio = mt_rand(1, 50);
+
+do {
+
+    $chute = (int) readline("\ndigite um numero: ");
+    $num_tentativas++;
+
+    if ($chute == "") {
+        print("you win :D \n");
+    } else {
+        print("loser, ");
+
+        if ($chute < 42) {
+            print("o valor do chute eh baixo \n");
+        } else {
+            print("o valor do chute eh alto \n");
+        }
+    }
+} while ($chute != $num_aleatorio);
